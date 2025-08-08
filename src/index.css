@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind utilities;
+
+/* Helper komponentlar */
+@layer components {
+  .card { @apply rounded-2xl border border-slate-700/40 bg-slate-900 text-slate-100; }
+  .btn  { @apply inline-flex items-center gap-2 rounded-xl border border-slate-700/50
+                 px-4 py-2 bg-slate-800 text-slate-100 hover:bg-slate-700; }
+  .btn-primary { @apply bg-indigo-600 text-white border-indigo-400 hover:bg-indigo-500; }
+  .tag { @apply inline-block rounded-full border border-slate-700/50 px-3 py-0.5 text-sm
+                text-slate-400 bg-slate-800; }
+  .input { @apply bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-slate-100 w-full; }
+}
+.bg-grad{
+  background:
+    radial-gradient(1200px 600px at 20% -10%, #2b3360 0%, transparent 60%),
+    radial-gradient(1000px 600px at 90% 10%, #1b423f 0%, transparent 50%)
+}
+
+/* Light mode (kunduzgi) uchun sinf */
+.light .card{ @apply bg-white text-slate-900 border-slate-200; }
+.light .btn { @apply bg-white text-slate-800 border-slate-300 hover:bg-slate-50; }
+.light .btn-primary{ @apply bg-indigo-600 text-white border-indigo-500; }
+.light .tag{ @apply bg-white text-slate-600 border-slate-300; }
+.light .input{ @apply bg-white text-slate-900 border-slate-300; }
